@@ -64,7 +64,7 @@ function CourseManagement() {
 
   return (
     <div className="box">
-      <h2>Course Management</h2>
+      <h2>Course Management System</h2>
 
       <input
         value={course}
